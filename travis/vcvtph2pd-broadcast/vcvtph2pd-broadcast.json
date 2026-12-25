@@ -1,0 +1,14 @@
+[
+ {
+  "description": "VCVTPH2PD memory broadcasts (issue #263)",
+  "id": "vcvtph2pd-broadcast",
+  "format": "bin",
+  "source": "vcvtph2pd-broadcast.asm",
+  "target": [
+   {
+    "output": "vcvtph2pd-broadcast.bin",
+    "match": "vcvtph2pd-broadcast.bin.t"
+   }
+  ]
+ }
+]
